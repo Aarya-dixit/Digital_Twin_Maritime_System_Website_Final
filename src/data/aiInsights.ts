@@ -1,0 +1,48 @@
+import type { AIInsight } from '../types';
+
+export const INITIAL_INSIGHTS: AIInsight[] = [
+  {
+    id: 'ins-001',
+    type: 'congestion',
+    title: 'High Terminal Occupancy Warning',
+    description: 'NSICT crane utilization is at 85% and berths are 67% occupied. Wait times for incoming vessels may increase by 45 minutes over the next 6 hours.',
+    severity: 'warning',
+    confidence: 94,
+    affectedVessels: ['v002', 'v010'],
+    recommendation: 'Optimize berth allocation sequence or divert minor vessels to NSFT where occupancy is currently low.',
+    timestamp: new Date(),
+  },
+  {
+    id: 'ins-002',
+    type: 'fuel',
+    title: 'Fuel Optimization Recommendation',
+    description: 'MSC SHREYA is operating at 12.4 knots. Reducing speed to 11.2 knots will decrease fuel consumption by 12% while maintaining berth allocation schedule.',
+    severity: 'success',
+    confidence: 89,
+    affectedVessels: ['v001'],
+    recommendation: 'Issue speed reduction directive via VTS channel to MSC SHREYA to achieve ECO speed parameters.',
+    timestamp: new Date(),
+  },
+  {
+    id: 'ins-003',
+    type: 'risk',
+    title: 'Vessel Mechanical Risk Warning',
+    description: 'APL GUJARAT is reporting elevated engine vibrations (2.1 mm/s, normal < 1.5 mm/s) and engine efficiency degraded. High anomaly risk detected (28%).',
+    severity: 'critical',
+    confidence: 96,
+    affectedVessels: ['v005'],
+    recommendation: 'Coordinate immediate auxiliary tug assistance during transit through the narrow inner channel. Place repair crew on alert.',
+    timestamp: new Date(),
+  },
+  {
+    id: 'ins-004',
+    type: 'eta',
+    title: 'ETA Delay Prediction',
+    description: 'Heavy swells at the pilot station (Outer Anchorage) may cause 15-20 min delays for piloting boarding operations for incoming vessels.',
+    severity: 'info',
+    confidence: 78,
+    affectedVessels: ['v007', 'v009'],
+    recommendation: 'Update Port Community System (PCS) scheduling log with 20-minute buffer for all vessels currently in outer anchorage.',
+    timestamp: new Date(),
+  },
+];
