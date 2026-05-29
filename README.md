@@ -114,12 +114,60 @@ Digital_Twin_Maritime_System_Website/
 └── README.md               # This file
 ```
 
+
 ## Contributors
 
-- **Kanishka Gole** - [GitHub](https://github.com/KanishkaGole) | kanishkag2020@gmail.com
-- **Aarya Dixit** - [GitHub](https://github.com/Aarya-dixit) | gokuvegetaarya@gmail.com
-- **Arav Rakhasia** - Contributor
+This project was developed as a collaborative team effort:
 
-## License
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/KanishkaGole">
+        <img src="https://github.com/KanishkaGole.png" width="100px;" alt="Kanishka Gole"/>
+        <br />
+        <sub><b>Kanishka Gole</b></sub>
+      </a>
+      <br />
+      <a href="https://github.com/KanishkaGole/AI-Gym-Trainer/commits?author=KanishkaGole" title="Code">💻</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Aarya-dixit">
+        <img src="https://github.com/Aarya-dixit.png" width="100px;" alt="Arya Dixit"/>
+        <br />
+        <sub><b>Arya Dixit</b></sub>
+      </a>
+      <br />
+      <a href="https://github.com/KanishkaGole/AI-Gym-Trainer/commits?author=Aarya-dixit" title="Code">💻</a>
+    </td>
+    <td align="center">
+      <a href="">
+        <img src="" width="100px;" alt="Arav Rakhasia"/>
+        <br />
+        <sub><b>Arav Rakhasia</b></sub>
+      </a>
+      <br />
+      <a href="https://github.com/KanishkaGole/AI-Gym-Trainer/commits?author=Arav Rakhasia" title="Code">💻</a>
+    </td>
+  </tr>
+</table>
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+---
+
+## Contact
+
+**Team Members:**
+
+**Kanishka Gole**
+- Email: kanishkag2020@gmail.com
+- GitHub: [@KanishkaGole](https://github.com/KanishkaGole)
+
+**Arya Dixit**
+- Email: gokuvegetaarya@gmail.com
+- GitHub: [@Aarya-dixit](https://github.com/Aarya-dixit)
+
+**Arav Rakhasia**
+- Email: arav.rakhasia27@nmims.in
+- GitHub: 
+
+---
+
