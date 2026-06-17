@@ -3,6 +3,7 @@ import { MapContainer, TileLayer, Polygon, Polyline, Marker, Popup, useMap, useM
 import L from 'leaflet';
 import { useStore } from '../../store/useStore';
 import type { Terminal, Vessel } from '../../types';
+import { GLOBAL_PORTS } from '../../data/globalPorts';
 import 'leaflet/dist/leaflet.css';
 
 // SVG Vessel Marker Generator
@@ -87,23 +88,6 @@ export const PortMap: React.FC = () => {
     [18.950, 72.775],
   ];
 
-  // Shipping Channels
-  const mainChannelCoords: [number, number][] = [
-    [18.960, 72.780],
-    [18.955, 72.820],
-    [18.951, 72.855],
-    [18.948, 72.900],
-    [18.945, 72.930],
-    [18.943, 72.950],
-  ];
-
-  const secondaryChannelCoords: [number, number][] = [
-    [18.948, 72.900],
-    [18.942, 72.915],
-    [18.940, 72.935],
-    [18.937, 72.955],
-  ];
-
   return (
     <div className="w-full h-full relative overflow-hidden bg-navy-950">
       <MapContainer
@@ -151,6 +135,26 @@ export const PortMap: React.FC = () => {
             </React.Fragment>
           ))}
 
+        {/* Global Ports Layer */}
+        {layers.terminals &&
+          GLOBAL_PORTS.map((port) => (
+            <Marker
+              key={port.id}
+              position={[port.position.lat, port.position.lng]}
+              icon={L.divIcon({
+                className: 'global-port-label',
+                html: `
+                  <div class="w-2 h-2 rounded-full bg-cyan-500 border border-cyan-200 shadow-[0_0_8px_rgba(34,211,238,0.8)]"></div>
+                  <div class="absolute left-3 -top-1.5 px-1.5 py-0.5 rounded bg-[#040f24]/80 text-cyan-200 font-orbitron text-[8px] whitespace-nowrap">
+                    ${port.name}
+                  </div>
+                `,
+                iconSize: [8, 8],
+                iconAnchor: [4, 4],
+              })}
+            />
+          ))}
+
         {/* 2. Routes & Navigation Channels Layer */}
         {layers.routes && (
           <>
@@ -165,26 +169,24 @@ export const PortMap: React.FC = () => {
                 dashArray: '5, 5',
               }}
             />
-            {/* Main Channel Polyline */}
-            <Polyline
-              positions={mainChannelCoords}
-              pathOptions={{
-                color: '#22d3ee',
-                weight: 2,
-                opacity: 0.35,
-                dashArray: '10, 8',
-              }}
-            />
-            {/* Secondary Channel Polyline */}
-            <Polyline
-              positions={secondaryChannelCoords}
-              pathOptions={{
-                color: '#2dd4bf',
-                weight: 1.5,
-                opacity: 0.3,
-                dashArray: '5, 5',
-              }}
-            />
+            {/* All Vessel Routes Polylines */}
+            {vessels.map((v) => {
+              if (v.route && v.route.length > 0) {
+                return (
+                  <Polyline
+                    key={`route-${v.id}`}
+                    positions={v.route.map((p) => [p.lat, p.lng] as [number, number])}
+                    pathOptions={{
+                      color: '#3b82f6', // distinct blue as requested
+                      weight: 1.5,
+                      opacity: 0.5,
+                      dashArray: '5, 8',
+                    }}
+                  />
+                );
+              }
+              return null;
+            })}
           </>
         )}
 

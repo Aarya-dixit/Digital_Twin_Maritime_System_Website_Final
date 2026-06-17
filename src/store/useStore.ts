@@ -4,6 +4,8 @@ import { INITIAL_VESSELS } from '../data/vessels';
 import { INITIAL_TERMINALS } from '../data/terminals';
 import { INITIAL_INSIGHTS } from '../data/aiInsights';
 
+export type Page = 'home' | 'fleet' | 'infrastructure' | 'alerts' | 'vts' | 'analytics' | 'ai';
+
 interface MapLayers {
   vessels: boolean;
   terminals: boolean;
@@ -23,6 +25,7 @@ interface DigitalTwinStore {
   drawerVesselId: string | null;
   drawerTab: string;
   viewMode: 'map' | 'inspector';
+  activePage: Page;
   
   // Simulation Controls
   isPlaying: boolean;
@@ -42,6 +45,7 @@ interface DigitalTwinStore {
   openDrawer: (vesselId: string | null) => void;
   setDrawerTab: (tab: string) => void;
   setViewMode: (viewMode: 'map' | 'inspector') => void;
+  setActivePage: (page: Page) => void;
   
   togglePlay: () => void;
   setSpeedMultiplier: (speed: number) => void;
@@ -126,6 +130,7 @@ export const useStore = create<DigitalTwinStore>((set, get) => ({
   drawerVesselId: null,
   drawerTab: 'overview',
   viewMode: 'map',
+  activePage: 'home',
   
   isPlaying: true,
   speedMultiplier: 1,
@@ -139,8 +144,8 @@ export const useStore = create<DigitalTwinStore>((set, get) => ({
     traffic: true,
     heatmap: false,
   },
-  mapCenter: { lat: 18.9480, lng: 72.9100 },
-  mapZoom: 12,
+  mapCenter: { lat: 15.0, lng: 60.0 },
+  mapZoom: 3,
 
   // Actions
   setVessels: (vessels) => set({ vessels }),
@@ -180,6 +185,7 @@ export const useStore = create<DigitalTwinStore>((set, get) => ({
   openDrawer: (vesselId) => set({ drawerVesselId: vesselId }),
   setDrawerTab: (tab) => set({ drawerTab: tab }),
   setViewMode: (viewMode) => set({ viewMode }),
+  setActivePage: (activePage) => set({ activePage }),
 
   togglePlay: () => set((state) => ({ isPlaying: !state.isPlaying })),
   setSpeedMultiplier: (speedMultiplier) => set({ speedMultiplier }),
