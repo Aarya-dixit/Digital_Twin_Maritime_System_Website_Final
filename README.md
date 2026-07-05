@@ -41,8 +41,8 @@ The Digital Twin Maritime System is an advanced web application designed for mar
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/KanishkaGole/Digital_Twin_Maritime_System_Website.git
-cd Digital_Twin_Maritime_System_Website
+git clone https://github.com/Aarya-dixit/Digital_Twin_Maritime_System_Website_Final.git
+cd Digital_Twin_Maritime_System_Website_Final
 ```
 
 2. Install dependencies:
@@ -128,16 +128,16 @@ This project was developed as a collaborative team effort:
         <sub><b>Kanishka Gole</b></sub>
       </a>
       <br />
-      <a href="https://github.com/KanishkaGole/AI-Gym-Trainer/commits?author=KanishkaGole" title="Code">💻</a>
+      <a href="https://github.com/Aarya-dixit/Digital_Twin_Maritime_System_Website_Final/commits?author=KanishkaGole" title="Code">💻</a>
     </td>
     <td align="center">
       <a href="https://github.com/Aarya-dixit">
-        <img src="https://github.com/Aarya-dixit.png" width="100px;" alt="Arya Dixit"/>
+        <img src="https://github.com/Aarya-dixit.png" width="100px;" alt="Aarya Dixit"/>
         <br />
-        <sub><b>Arya Dixit</b></sub>
+        <sub><b>Aarya Dixit</b></sub>
       </a>
       <br />
-      <a href="https://github.com/KanishkaGole/AI-Gym-Trainer/commits?author=Aarya-dixit" title="Code">💻</a>
+      <a href="https://github.com/Aarya-dixit/Digital_Twin_Maritime_System_Website_Final/commits?author=Aarya-dixit" title="Code">💻</a>
     </td>
     <td align="center">
       <a href="">
@@ -146,7 +146,7 @@ This project was developed as a collaborative team effort:
         <sub><b>Arav Rakhasia</b></sub>
       </a>
       <br />
-      <a href="https://github.com/KanishkaGole/AI-Gym-Trainer/commits?author=Arav Rakhasia" title="Code">💻</a>
+      <a href="https://github.com/Aarya-dixit/Digital_Twin_Maritime_System_Website_Final/commits?author=Arav Rakhasia" title="Code">💻</a>
     </td>
   </tr>
 </table>
@@ -161,7 +161,7 @@ This project was developed as a collaborative team effort:
 - Email: kanishkag2020@gmail.com
 - GitHub: [@KanishkaGole](https://github.com/KanishkaGole)
 
-**Arya Dixit**
+**Aarya Dixit**
 - Email: gokuvegetaarya@gmail.com
 - GitHub: [@Aarya-dixit](https://github.com/Aarya-dixit)
 

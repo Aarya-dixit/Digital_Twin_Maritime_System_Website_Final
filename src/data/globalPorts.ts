@@ -88,5 +88,37 @@ export const GLOBAL_PORTS: GlobalPort[] = [
       "lat": -33.9,
       "lng": 18.4
     }
+  },
+  {
+    "id": "abu_dhabi",
+    "name": "Abu Dhabi",
+    "position": {
+      "lat": 24.45,
+      "lng": 54.37
+    }
+  },
+  {
+    "id": "kaohsiung",
+    "name": "Kaohsiung",
+    "position": {
+      "lat": 22.6,
+      "lng": 120.3
+    }
+  },
+  {
+    "id": "marseille",
+    "name": "Marseille",
+    "position": {
+      "lat": 43.3,
+      "lng": 5.3
+    }
+  },
+  {
+    "id": "tokyo",
+    "name": "Tokyo",
+    "position": {
+      "lat": 35.6,
+      "lng": 139.6
+    }
   }
 ];
